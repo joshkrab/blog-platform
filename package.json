@@ -1,6 +1,6 @@
 {
-  "name": "incora-test",
-  "homepage": "https://joshkrab.github.io/incora-test/",
+  "name": "blog-platform",
+  "homepage": "https://joshkrab.github.io/blog-platform/",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
